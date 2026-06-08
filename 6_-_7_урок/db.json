@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "title": "asdasdasd",
+      "body": "",
+      "id": "5OFsXr3STiE"
+    },
+    {
+      "title": "Mersedez",
+      "body": "I8",
+      "id": "0Lg_mICzWVU"
+    },
+    {
+      "title": "asdasda",
+      "body": "asdasd",
+      "id": "wNOTE0cHy1k"
+    },
+    {
+      "title": "asdasd",
+      "body": "asdasd",
+      "id": "p6mrEC6Ples"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

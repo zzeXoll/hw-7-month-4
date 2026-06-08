@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberPost CRUD</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <h1 class="title">Список постов</h1>
+
+    <form class="form" id="post-form">
+        <input class="form-input" placeholder="Заголовок к посту..." id="title-input" required />
+        <textarea class="form-body" placeholder="Текст к посту..." id="body-input" required></textarea>
+        <button class="form-btn" type="submit">ОТПРАВИТЬ</button>
+    </form>
+
+    <ul class="posts-list" id="posts-list"></ul>
+
+    <script src="./main.js"></script>
+</body>
+</html>

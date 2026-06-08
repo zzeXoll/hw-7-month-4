@@ -1,0 +1,96 @@
+@import url('https://googleapis.com');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #252525;
+    color: gold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.form {
+    max-width: 412px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border: solid 1px gold;
+    padding: 15px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.form-input, .form-body, .edit-input, .edit-body {
+    background-color: black;
+    border: 0.5px solid gold;
+    color: gold;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.form-input:focus, .form-body:focus {
+    outline: 1px solid gold;
+}
+
+.form-btn {
+    padding: 10px;
+    background-color: gold;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-btn:hover {
+    background-color: #ffd700;
+    box-shadow: 0 0 10px gold;
+}
+
+.posts-list {
+    max-width: 412px;
+    width: 100%;
+    list-style: none;
+}
+
+.posts-list li {
+    margin-top: 15px;
+    padding: 10px;
+    border-bottom: 0.5px solid gold;
+    background: #2a2a2a;
+    border-radius: 5px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.action-btn {
+    background: none;
+    border: 1px solid gold;
+    color: gold;
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.delete-btn { border-color: #ff4d4d; color: #ff4d4d; }
+.save-btn { background: gold; color: black; border: none; }
